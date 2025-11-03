@@ -60,7 +60,7 @@ int main() {
     printf("\n0-100 units: Rs. 1.20 per unit");
     printf("\n101-200 units: Rs. 2.00 per unit");
     printf("\n201-300 units: Rs. 3.00 per unit");
-    printf("\nAbove 300 units: Rs. 3.50 per unit\n");
+    printf("\nAbove 300 units: Rs. 4.00 per unit\n");
     
     return 0;
 }
